@@ -1,0 +1,36 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Carpetas de compilación
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esults/
+
+# Paquetes NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuración local
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+# Archivos de publicación
+.publish/
+
+# Configuración específica de IDE
+.idea/
+.vscode/
+
+
