@@ -155,16 +155,15 @@
             lbFecha.Size = new Size(47, 19);
             lbFecha.TabIndex = 11;
             lbFecha.Text = "Fecha";
-            lbFecha.Click += lbFecha_Click;
-            // 
+            
             // fecha
             // 
             fecha.Location = new Point(432, 193);
             fecha.Name = "fecha";
             fecha.Size = new Size(180, 23);
             fecha.TabIndex = 12;
-            fecha.ValueChanged += fecha_ValueChanged;
-            // 
+          
+            
             // lbAsistencia
             // 
             lbAsistencia.AutoSize = true;

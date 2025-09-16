@@ -16,17 +16,7 @@ namespace WinFormsApp1
         public DateTime fecha {get; set;}
         public bool asistencia {get; set;}
 
-
-        public Empleado(){
-            nombre = "";
-            primerApellido = "";
-            segApellido = "";
-            documento= "";
-            cargo = "";
-            fecha = DateTime.Now;
-            asistencia = false;
-        }
-
+        //costructor
         public Empleado(string empNombre, string empPrimerApellido, string empSegApellido, string empDocumento, string empCargo, DateTime empFecha, bool empAsistencia) {
             nombre = empNombre;
             primerApellido = empPrimerApellido;
@@ -37,6 +27,7 @@ namespace WinFormsApp1
             asistencia = empAsistencia;
         }
 
+        //metodo
         public string ObtenerInformacion()
         {
             string estado = asistencia ? "Presente" : "Ausente";
